@@ -207,6 +207,12 @@ const config: Config = {
           label: '最佳实践',
         },
         {
+          type: 'docSidebar',
+          sidebarId: 'builderSidebar',
+          label: '桌面端文档',
+          position: 'left',
+        },
+        {
           to: '/blog',
           label: '博客',
         },
