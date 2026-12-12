@@ -1,0 +1,88 @@
+docs/builder/account/plan.md
+  h_1357120dc84966 1-61
+docs/builder/account/usage.md
+  h_1357120dc84966 1-73
+docs/builder/changelog.md
+  h_1357120dc84966 1-89
+docs/builder/getting-started/app-types.md
+  h_1357120dc84966 1-71
+docs/builder/getting-started/first-app.md
+  h_1357120dc84966 1-73
+docs/builder/getting-started/overview.md
+  h_1357120dc84966 1-70
+docs/builder/getting-started/preview-publish.md
+  h_1357120dc84966 1-85
+docs/builder/getting-started/quickstart.md
+  h_1357120dc84966 1-80
+docs/builder/getting-started/workspace.md
+  h_1357120dc84966 1-111
+docs/builder/guide/automation.md
+  h_1357120dc84966 1-123
+docs/builder/guide/composer.md
+  h_1357120dc84966 1-104
+docs/builder/guide/custom-model.md
+  h_1357120dc84966 1-91
+docs/builder/guide/design-style.md
+  h_1357120dc84966 1-86
+docs/builder/guide/experts.md
+  h_1357120dc84966 1-87
+docs/builder/guide/faq.md
+  h_1357120dc84966 1-126
+docs/builder/guide/iteration.md
+  h_1357120dc84966 1-123
+docs/builder/guide/permissions.md
+  h_1357120dc84966 1-107
+docs/builder/guide/plan-mode.md
+  h_1357120dc84966 1-99
+docs/builder/guide/prompting.md
+  h_1357120dc84966 1-116
+docs/builder/guide/services.md
+  h_1357120dc84966 1-79
+docs/builder/guide/skills.md
+  h_1357120dc84966 1-109
+docs/builder/guide/version-management.md
+  h_1357120dc84966 1-23
+docs/builder/services/ai.md
+  h_1357120dc84966 1-103
+docs/builder/services/alipay-login.md
+  h_1357120dc84966 1-74
+docs/builder/services/appbase.md
+  h_1357120dc84966 1-114
+docs/builder/services/dynamic.md
+  h_1357120dc84966 1-97
+docs/builder/services/maps.md
+  h_1357120dc84966 1-76
+docs/builder/services/operations.md
+  h_1357120dc84966 1-94
+docs/builder/services/overview.md
+  h_1357120dc84966 1-87
+docs/builder/services/pay.md
+  h_1357120dc84966 1-98
+docs/builder/shapes/alipay-mini.md
+  h_1357120dc84966 1-133
+docs/builder/shapes/fullstack.md
+  h_1357120dc84966 1-150
+docs/builder/shapes/h5.md
+  h_1357120dc84966 1-124
+docs/builder/shapes/lingguang.md
+  h_1357120dc84966 1-106
+docs/builder/shapes/weapp.md
+  h_1357120dc84966 1-123
+docs/builder/shapes/xhs-widget.md
+  h_1357120dc84966 1-141
+docusaurus.config.ts
+  h_1357120dc84966 209-214
+sidebars.ts
+  h_1357120dc84966 16-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6b51fdc04de203246e5b5a68d6a94a0cc94cd4ed",
+  "prompts": {},
+  "humans": {
+    "h_1357120dc84966": {
+      "author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
